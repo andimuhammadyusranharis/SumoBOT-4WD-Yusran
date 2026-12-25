@@ -1,0 +1,12 @@
+# Hasil kompilasi Arduino
+build/
+*.bin
+*.elf
+*.map
+
+# Editor dan sistem operasi
+.vscode/
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
